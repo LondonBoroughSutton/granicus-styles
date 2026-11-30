@@ -988,9 +988,9 @@ div#anonymousLoginScreen {
 }
 
 #anonymousLoginScreen a#btn-register {
-    border: 2px solid var(--color-lbs-green);
-    color: var(--color-white) !important;
-    background-color: var(--color-lbs-green);
+    border: 2px solid var(--color-yellow);
+    color: var(--color-text-primary) !important;
+    background-color: var(--color-yellow);
     box-shadow: none;
     border-radius: 0;
     cursor: pointer;
@@ -1016,10 +1016,12 @@ div#anonymousLoginScreen {
 }
 
 #anonymousLoginScreen a#btn-register:hover {
-    color: var(--color-lbs-green) !important;
-    background-color: var(--color-white) !important;
+    
+    color: var(--color-text-primary) !important;
+    background-color: var(--color-yellow-dark) !important;
+    outline-color: var(--color-text-primary);
     box-shadow: none !important;
-    border: 2px solid var(--color-lbs-green);
+    border: 2px solid var(--color-text-primary);
     padding: 1.2rem 2.4rem;
 }
 
@@ -1028,9 +1030,11 @@ div#anonymousLoginScreen {
 }
 
 #anonymousLoginScreen a#btn-register:focus:not(:hover) {
+    
     color: var(--color-text-primary) !important;
-    background-color: var(--color-yellow) !important;
+    background-color: var(--color-yellow-dark) !important;
     box-shadow: none !important;
+    border: 2px solid var(--color-text-primary);
 }
 
 #anonymousLoginScreen #btn-login .fa:before {
@@ -1039,9 +1043,11 @@ div#anonymousLoginScreen {
 }
 
 #anonymousLoginScreen #btn-login {
-    border: 2px solid var(--color-yellow);
-    color: var(--color-text-primary) !important;
-    background-color: var(--color-yellow);
+
+    border: 2px solid var(--color-lbs-green);
+    color: var(--color-white) !important;
+    background-color: var(--color-lbs-green);
+    box-shadow: none;
     border-radius: 0px;
     cursor: pointer;
     display: inline-block;
@@ -1066,20 +1072,17 @@ div#anonymousLoginScreen {
 }
 
 #anonymousLoginScreen>#btn-login:hover {
-    color: var(--color-text-primary) !important;
-    background-color: var(--color-yellow-dark) !important;
-    outline-color: var(--color-text-primary);
+    color: var(--color-lbs-green) !important;
+    background-color: var(--color-white) !important;
     box-shadow: none !important;
-    border: 2px solid var(--color-text-primary);
+    border: 2px solid var(--color-lbs-green);
     padding: 1.2rem 2.4rem;
 }
 
-#anonymousLoginScreen .btn-custom:focus:not(:hover) {
+#anonymousLoginScreen #btn-login.btn-custom:focus:not(:hover) {
     color: var(--color-text-primary) !important;
-    background-color: var(--color-yellow-dark) !important;
+    background-color: var(--color-yellow) !important;
     box-shadow: none !important;
-    border: 2px solid var(--color-text-primary);
-    outline: 4px solid var(--color-text-primary) !important;
 }
 
 #anonymousLoginScreen #btn-anon {
@@ -1088,6 +1091,7 @@ div#anonymousLoginScreen {
     padding-right: 0 !important;
     margin-top: 0rem !important;
     text-align: left;
+    text-decoration: underline !important;
 }
 
 #anonymousLoginScreen #btn-anon:hover {
@@ -1098,10 +1102,10 @@ div#anonymousLoginScreen {
 
 #anonymousLoginScreen #btn-anon:focus:not(:hover) {
     border: 2px solid transparent !important;
-    box-shadow: none !important;
-    color: var(--color-link-hover) !important;
-    text-decoration: underline !important;
-    background: #fd0
+    color: var(--color-text-primary) !important;
+    text-decoration: none !important;
+    background: var(--color-yellow);
+    box-shadow: 0 -2px var(--color-focus), 0 4px var(--color-text-primary);
 }
 
 div#anonymousLoginScreen {
