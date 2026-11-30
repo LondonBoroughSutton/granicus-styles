@@ -123,13 +123,13 @@ body._AF article, body._AF footer, body._AF form, body._AF header, body._AF inpu
     margin-bottom: 0 !important;
 }
 
-.achieveforms-container .all-sections .field[data-field-type="subform"] > .fieldContent.bg-subform {
+.achieveforms-container .all-sections .field[data-field-type="subform"]>.fieldContent.bg-subform {
     background: var(--color-light-grey);
-    padding: 1rem; 
+    padding: 1rem;
     margin-bottom: 4.8rem !important;
 }
 
-.achieveforms-container .all-sections .field[data-field-type="subform"] > .fieldContent.bg-subform .repeatable-value-header {
+.achieveforms-container .all-sections .field[data-field-type="subform"]>.fieldContent.bg-subform .repeatable-value-header {
     color: var(--color-white);
     background: var(--color-dark-grey);
 }
@@ -2066,7 +2066,7 @@ output {
     opacity: 1;
 }
 
-.form-control:-ms-input-placeholder  {
+.form-control:-ms-input-placeholder {
     color: var(--color-mid-grey) !important;
     opacity: 1;
 }
@@ -2085,7 +2085,7 @@ input[type="text"]:hover {
     opacity: 1 !important;
 }
 
-input[type="text"]:hover::placeholder, 
+input[type="text"]:hover::placeholder,
 input[type="text"]::placeholder {
     color: var(--color-mid-grey) !important;
     opacity: 1 !important;
@@ -2581,12 +2581,12 @@ textarea.input-lg, select[multiple].input-lg {
     padding: 1.2rem 2.4rem;
 }
 
-.achieveforms-container .fillinButtons-wrapper .fillinButtons .btn {
+._AF .btn, .achieveforms-container .btn, .btn, .achieveforms-container .fillinButtons-wrapper .fillinButtons .btn {
     margin-bottom: 3.2rem;
 }
 
 @media (min-width: 768px) {
-    .achieveforms-container .fillinButtons-wrapper .fillinButtons .btn {
+    ._AF .btn, .achieveforms-container .btn, .btn, .achieveforms-container .fillinButtons-wrapper .fillinButtons .btn {
         margin-top: 0;
         margin-bottom: 0;
         font-size: 2rem !important;
@@ -2694,12 +2694,12 @@ a.btn.disabled, fieldset[disabled] a.btn {
 .btn-primary {
     color: var(--color-white);
     background-color: var(--color-lbs-green);
-    border: 2px solid var(--color-text-primary);
+    border: 2px solid var(--color-lbs-green);
 }
 
 .btn-primary:focus, .btn-primary.focus {
     color: var(--color-text-primary);
-    background-color: var(--color-focus);
+    background-color: var(--color-yellow);
     border: 2px solid var(--color-text-primary);
 }
 
@@ -10800,7 +10800,7 @@ ul.sectionsHeadInner {
 }
 
 
-.bootstrap-datetimepicker-widget > .help-text {
+.bootstrap-datetimepicker-widget>.help-text {
     max-width: 300px;
 }
 
@@ -10900,7 +10900,7 @@ html._AF .achieveform a:not([role="button"]):focus {
 .achieveforms-container .fillinButtons .btn-af.previousbutton:hover {
     background-color: var(--color-yellow-dark);
     border: 2px solid var(--color-yellow-dark);
-} 
+}
 
 .achieveforms-container .fillinButtons .btn-af.previousbutton:focus {
     background-color: var(--color-yellow);
@@ -10916,7 +10916,7 @@ html._AF .achieveform a:not([role="button"]):focus {
 .achieveforms-container .fillinButtons .btn-af.savebutton:hover {
     background-color: var(--color-yellow-dark);
     border: 2px solid var(--color-yellow-dark);
-} 
+}
 
 .achieveforms-container .fillinButtons .btn-af.savebutton:focus {
     background-color: var(--color-yellow);
@@ -13063,7 +13063,7 @@ tbody.custom-tbody>tr>td {
     color: var(--color-error) !important;
 }
 
-#search-again-container{
+#search-again-container {
     margin: 53px 50px 0px 210px !important;
     max-width: 6em;
 }
