@@ -965,6 +965,10 @@ a.lbs-link-button--primary-inverse:focus:not(:hover) {
 }
 
 /* Registration page */
+#anonymousLoginScreen h1 {
+    font-weight: 600 !important;
+}
+
 div#anonymousLoginScreen {
     display: flex;
     flex-direction: column;
