@@ -10907,6 +10907,24 @@ html._AF .achieveform a:not([role="button"]):focus {
     border: 2px solid var(--color-yellow);
 }
 
+.achieveforms-container .fillinButtons .btn-af.savebutton {
+    color: var(--color-text-primary) !important;
+    background-color: var(--color-yellow);
+    border: 2px solid var(--color-yellow);
+}
+
+.achieveforms-container .fillinButtons .btn-af.savebutton:hover {
+    background-color: var(--color-yellow-dark);
+    border: 2px solid var(--color-yellow-dark);
+} 
+
+.achieveforms-container .fillinButtons .btn-af.savebutton:focus {
+    background-color: var(--color-yellow);
+    border: 2px solid var(--color-yellow);
+}
+
+
+
 .achieveforms-container .fillinButtons .btn-af.submitbutton.repeat-subform-btn {
     color: var(--color-lbs-green);
     background-color: var(--color-white);
