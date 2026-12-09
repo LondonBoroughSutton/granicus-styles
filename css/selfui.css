@@ -1699,3 +1699,8 @@ table#MyRequestTable+.table_actions>.table_buttons {
         gap: 4.8rem;
     }
 }
+
+div.error.pageLevel, div.verificationInfoText, div.verificationSuccessText, div.verificationErrorText {
+    border-left: 10px solid var(--color-lbs-green);
+    background: var(--color-green-pale);
+}
