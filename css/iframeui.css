@@ -2572,7 +2572,7 @@ textarea.input-lg, select[multiple].input-lg {
     white-space: normal;
     padding: 1.2rem 2.4rem;
     font-size: 1.8rem;
-    line-height: 1.42857143;
+    line-height: 28px;
     border-radius: 0px;
     -webkit-user-select: none;
     -moz-user-select: none;
@@ -2590,6 +2590,8 @@ textarea.input-lg, select[multiple].input-lg {
         margin-top: 0;
         margin-bottom: 0;
         font-size: 2rem !important;
+        line-height: 26px;
+
     }
 }
 
@@ -10359,10 +10361,9 @@ input[type='text'] {
     border-radius: 0;
 }
 
-.btn-default,
-.btn-af {
+.btn-default, .btn.btn-default, .btn-af, .btn.btn-af  {
     border-radius: 0px;
-    padding: 10px 25px;
+    padding: 1.2rem 2.4rem;
     color: var(--color-white);
     background-color: var(--color-lbs-green);
     border: 2px solid var(--color-lbs-green);
@@ -11846,7 +11847,7 @@ span.form-link-color {
     font-size: 16px !important;
     border-radius: 0 !important;
     box-shadow: none !important;
-    padding: 10px 25px !important;
+    padding: 1.2rem 2.4rem !important;
 }
 
 .link-search-button:hover {
@@ -13066,4 +13067,36 @@ tbody.custom-tbody>tr>td {
 #search-again-container {
     margin: 53px 50px 0px 210px !important;
     max-width: 6em;
+}
+
+
+button#emailVerificationControl_but_send_new_code.sendNewCode {
+    color: var(--color-link-primary);
+    background: transparent;
+    box-shadow: none;
+    outline: none;
+    border: none !important;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+button#emailVerificationControl_but_send_new_code.sendNewCode:hover {
+    color: var(--color-link-hover);
+    outline: none;
+    border: none !important;
+}
+
+button#emailVerificationControl_but_send_new_code.sendNewCode:active {
+    color: var(--color-link-hover);
+    outline: none;
+    border: none !important;
+
+}
+
+button#emailVerificationControl_but_send_new_code.sendNewCode:focus:not(:active):not(:hover) {
+    background: var(--color-focus);
+    color: var(--color-link-hover) !important;
+    outline: none;
+    border: none !important;
+
 }
