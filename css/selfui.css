@@ -209,8 +209,16 @@ a.dropdown-toggle:hover {
 /*------LOGOUT MAIN CONTENT HEIGHT---------------*/
 .container.container-form {
     min-height: 250px;
-    padding: 3rem 0;
+    padding: 3rem 1rem;
 }
+
+@media (min-width: 768px) {
+    .container.container-form {
+        min-height: 250px;
+        padding: 3rem 0;
+    }
+}
+
 
 .logout-form {
     text-align: center;
@@ -1690,4 +1698,9 @@ table#MyRequestTable+.table_actions>.table_buttons {
     .lbs-footer__social {
         gap: 4.8rem;
     }
+}
+
+div.error.pageLevel, div.verificationInfoText, div.verificationSuccessText, div.verificationErrorText {
+    border-left: 10px solid var(--color-lbs-green);
+    background: var(--color-green-pale);
 }
