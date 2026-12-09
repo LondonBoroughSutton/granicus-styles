@@ -209,8 +209,16 @@ a.dropdown-toggle:hover {
 /*------LOGOUT MAIN CONTENT HEIGHT---------------*/
 .container.container-form {
     min-height: 250px;
-    padding: 3rem 0;
+    padding: 3rem 1rem;
 }
+
+@media (min-width: 768px) {
+    .container.container-form {
+        min-height: 250px;
+        padding: 3rem 0;
+    }
+}
+
 
 .logout-form {
     text-align: center;
