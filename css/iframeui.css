@@ -123,13 +123,13 @@ body._AF article, body._AF footer, body._AF form, body._AF header, body._AF inpu
     margin-bottom: 0 !important;
 }
 
-.achieveforms-container .all-sections .field[data-field-type="subform"] > .fieldContent.bg-subform {
+.achieveforms-container .all-sections .field[data-field-type="subform"]>.fieldContent.bg-subform {
     background: var(--color-light-grey);
-    padding: 1rem; 
+    padding: 1rem;
     margin-bottom: 4.8rem !important;
 }
 
-.achieveforms-container .all-sections .field[data-field-type="subform"] > .fieldContent.bg-subform .repeatable-value-header {
+.achieveforms-container .all-sections .field[data-field-type="subform"]>.fieldContent.bg-subform .repeatable-value-header {
     color: var(--color-white);
     background: var(--color-dark-grey);
 }
@@ -2066,7 +2066,7 @@ output {
     opacity: 1;
 }
 
-.form-control:-ms-input-placeholder  {
+.form-control:-ms-input-placeholder {
     color: var(--color-mid-grey) !important;
     opacity: 1;
 }
@@ -2085,7 +2085,7 @@ input[type="text"]:hover {
     opacity: 1 !important;
 }
 
-input[type="text"]:hover::placeholder, 
+input[type="text"]:hover::placeholder,
 input[type="text"]::placeholder {
     color: var(--color-mid-grey) !important;
     opacity: 1 !important;
@@ -2572,7 +2572,7 @@ textarea.input-lg, select[multiple].input-lg {
     white-space: normal;
     padding: 1.2rem 2.4rem;
     font-size: 1.8rem;
-    line-height: 1.42857143;
+    line-height: 28px;
     border-radius: 0px;
     -webkit-user-select: none;
     -moz-user-select: none;
@@ -2581,15 +2581,17 @@ textarea.input-lg, select[multiple].input-lg {
     padding: 1.2rem 2.4rem;
 }
 
-.achieveforms-container .fillinButtons-wrapper .fillinButtons .btn {
+._AF .btn, .achieveforms-container .btn, .btn, .achieveforms-container .fillinButtons-wrapper .fillinButtons .btn {
     margin-bottom: 3.2rem;
 }
 
 @media (min-width: 768px) {
-    .achieveforms-container .fillinButtons-wrapper .fillinButtons .btn {
+    ._AF .btn, .achieveforms-container .btn, .btn, .achieveforms-container .fillinButtons-wrapper .fillinButtons .btn {
         margin-top: 0;
         margin-bottom: 0;
         font-size: 2rem !important;
+        line-height: 26px;
+
     }
 }
 
@@ -2694,12 +2696,12 @@ a.btn.disabled, fieldset[disabled] a.btn {
 .btn-primary {
     color: var(--color-white);
     background-color: var(--color-lbs-green);
-    border: 2px solid var(--color-text-primary);
+    border: 2px solid var(--color-lbs-green);
 }
 
 .btn-primary:focus, .btn-primary.focus {
     color: var(--color-text-primary);
-    background-color: var(--color-focus);
+    background-color: var(--color-yellow);
     border: 2px solid var(--color-text-primary);
 }
 
@@ -10359,10 +10361,9 @@ input[type='text'] {
     border-radius: 0;
 }
 
-.btn-default,
-.btn-af {
+.btn-default, .btn.btn-default, .btn-af, .btn.btn-af  {
     border-radius: 0px;
-    padding: 10px 25px;
+    padding: 1.2rem 2.4rem;
     color: var(--color-white);
     background-color: var(--color-lbs-green);
     border: 2px solid var(--color-lbs-green);
@@ -10800,7 +10801,7 @@ ul.sectionsHeadInner {
 }
 
 
-.bootstrap-datetimepicker-widget > .help-text {
+.bootstrap-datetimepicker-widget>.help-text {
     max-width: 300px;
 }
 
@@ -10900,7 +10901,7 @@ html._AF .achieveform a:not([role="button"]):focus {
 .achieveforms-container .fillinButtons .btn-af.previousbutton:hover {
     background-color: var(--color-yellow-dark);
     border: 2px solid var(--color-yellow-dark);
-} 
+}
 
 .achieveforms-container .fillinButtons .btn-af.previousbutton:focus {
     background-color: var(--color-yellow);
@@ -10916,7 +10917,7 @@ html._AF .achieveform a:not([role="button"]):focus {
 .achieveforms-container .fillinButtons .btn-af.savebutton:hover {
     background-color: var(--color-yellow-dark);
     border: 2px solid var(--color-yellow-dark);
-} 
+}
 
 .achieveforms-container .fillinButtons .btn-af.savebutton:focus {
     background-color: var(--color-yellow);
@@ -11846,7 +11847,7 @@ span.form-link-color {
     font-size: 16px !important;
     border-radius: 0 !important;
     box-shadow: none !important;
-    padding: 10px 25px !important;
+    padding: 1.2rem 2.4rem !important;
 }
 
 .link-search-button:hover {
@@ -13063,7 +13064,39 @@ tbody.custom-tbody>tr>td {
     color: var(--color-error) !important;
 }
 
-#search-again-container{
+#search-again-container {
     margin: 53px 50px 0px 210px !important;
     max-width: 6em;
+}
+
+
+button#emailVerificationControl_but_send_new_code.sendNewCode {
+    color: var(--color-link-primary);
+    background: transparent;
+    box-shadow: none;
+    outline: none;
+    border: none !important;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+button#emailVerificationControl_but_send_new_code.sendNewCode:hover {
+    color: var(--color-link-hover);
+    outline: none;
+    border: none !important;
+}
+
+button#emailVerificationControl_but_send_new_code.sendNewCode:active {
+    color: var(--color-link-hover);
+    outline: none;
+    border: none !important;
+
+}
+
+button#emailVerificationControl_but_send_new_code.sendNewCode:focus:not(:active):not(:hover) {
+    background: var(--color-focus);
+    color: var(--color-link-hover) !important;
+    outline: none;
+    border: none !important;
+
 }
